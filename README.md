@@ -14,6 +14,12 @@ English | [简体中文](README_zh.md)
   <img src="docs/assets/demo.png" alt="UniCalli Demo" width="800">
 </p>
 
+## News
+
+- [12/01/2026] Kyoto-based artist Kuma Barbery used UniCalli to create calligraphy fonts for Shonoma and documented his process in a [French-language write-up](https://www.kumado.net/calligraphie/unicalli/).
+
+- Our paper was accepted by ICLR2026!!
+
 ## Overview
 
 UniCalli is a groundbreaking unified diffusion framework that addresses column-level generation of Chinese calligraphy. Unlike existing methods that focus on isolated character generation or compromise calligraphic correctness for page-level synthesis, UniCalli integrates both recognition and generation tasks in a single model, achieving superior results in both stylistic fidelity and structural accuracy.
